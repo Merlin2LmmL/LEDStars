@@ -5,8 +5,6 @@
 fp-info-cache
 *-backups/
 *.bak
-# Large Blender scene: attached to a GitHub Release instead of git
-render/*.blend
 render/*.blend1
 render/board.glb
 render/dl_tree/

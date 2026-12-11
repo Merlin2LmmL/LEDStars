@@ -2,7 +2,7 @@
 
 Everything needed to build 10 LEDStar boards. The components come from LCSC, the PCBs from JLCPCB and the solder paste
 from AliExpress. JLCPCB's Economic assembly wasn't available for this board (see the [journal](JOURNAL.md)), so the
-boards are assembled by hand. The parts list is also available as a spreadsheet: [`BOM.csv`](BOM.csv).
+boards are assembled by hand. The parts list is also available as a spreadsheet: [`BOM.csv`](../BOM.csv).
 
 ## Parts (per board and for 10 boards)
 
