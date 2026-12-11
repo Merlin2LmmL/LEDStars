@@ -3,7 +3,7 @@ title: "LEDStar"
 github: "https://github.com/Merlin2LmmL/LEDStars"
 description: "A Snowflake shaped Board with 5 arms and one set of red, yellow, white, blue and green LEDs per arm to hang on your Christmas tree!"
 created_at: "2026-11-17"
-total_time: "20h"
+total_time: "21h 30m"
 ---
 
 # November 17, 2026: Getting the Idea
@@ -191,5 +191,14 @@ After that i did the rerouting. Relatively small work. I had to redo mostly only
 
 ![](https://fabricate.hackclub-assets.com/ddc0f9a96ce1facbcfab3694dc8232b022edb4b72020a85a377d5d39f47c25ae/image-png/journal_schematic.png)
 ![](https://fabricate.hackclub-assets.com/9244b814be47e6cbeccc094ead1a051ec038f52122a74ed0d3f79084ac1b2f1a/image-png/journal_pcb.png)
+
+**Total time spent: 1h 30m**
+
+# December 11, 2026: Added untested firmware
+<!-- fabricate:entry 5956 -->
+
+Wrote some C firmware for the PY32F002A... I added some modes toggable using the modes switch. Some color modes and most importantly different whites temperature colors because my family cant agree on one lol... One half only likes warm white and the other only cold white... I will test as soon as the PCB arrives...
+
+![](https://fabricate.hackclub-assets.com/81d980f2e441a6e1c69a06bfb84e4c671d752a19f4742cd47be3c3b8751688bc/image-png/image.png)
 
 **Total time spent: 1h 30m**
