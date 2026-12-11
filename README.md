@@ -23,7 +23,7 @@ so from the back you only see glowing dots. The battery, chip and everything els
 - **Size:** about 99 × 95 mm, just under JLCPCB's 100 × 100 mm limit, with a hang hole in the top arm.
 - **3D model:** [`hardware/LEDStar.step`](hardware/LEDStar.step), the full assembled board with all components, exported from KiCad. There is no case or other mechanical part, so the CAD source is the KiCad project in [`hardware/`](hardware/) ([`LEDStars.kicad_pcb`](hardware/LEDStars.kicad_pcb), [`LEDStars.kicad_sch`](hardware/LEDStars.kicad_sch) and [`LEDStars.kicad_pro`](hardware/LEDStars.kicad_pro)).
 
-It's still only a design. No board has been ordered yet and there's no firmware in this repo.
+It's still only a design. No board has been ordered yet. [`software/`](software/) has temporary firmware that has never run on a board.
 
 ## Gallery
 
